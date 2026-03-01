@@ -1,19 +1,17 @@
-#pragma once
-#include <common.h>
-#include <iostream>
-#include <vector>
-#include <fstream>
-#include <iomanip>
-
-
+#include "common.h"
+#include "_string.h"
 class Cartridge {
+
   public:
-    Cartridge(const char* filename);
-    std::string get_title() const;
-    std::string get_manufacturer_code() const;
-    std::string get_cgb_flag() const;
-    std::string get_sgb_flag() const;
+    Cartridge(string file_name);
+    ~Cartridge();
+    u8* rom_data;
+    u8* ram_data;
+    u32 rom_size;
+    string title;
+    string manufacturer;
+    u8 get_reg8(char reg);
+    u16 get_reg16(string reg);
   private:
-    std::vector<unsigned char> data;
-    bool get_checksum_valid() const;
+    u8 flags;
 };

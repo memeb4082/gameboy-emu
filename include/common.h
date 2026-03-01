@@ -1,5 +1,17 @@
 #pragma once
 
-#define HEX_TO_INT(c) ((c >= '0' && c <= '9') ? (c - '0') : ((c >= 'A' && c <= 'F') ? (c - 'A' + 10) : ((c >= 'a' && c <= 'f') ? (c - 'a' + 10) : -1)))
+#include <iostream>
+#include <string>
 
 
+typedef uint8_t u8;
+typedef uint16_t u16;
+typedef uint32_t u32;
+typedef int8_t s8;
+typedef int16_t s16;
+typedef int32_t s32;
+typedef float f32;
+typedef double f64;
+using std::string;
+using std::cout;
+using std::endl;

@@ -18,5 +18,5 @@ Cartridge::Cartridge(string file_name) {
   cout << "Title: " << title << endl;
   cout << "Manufacturer: " << manufacturer << endl;
   cout << "Rom data: " << endl;
-}
-Cartridge::~Cartridge() { delete[] rom_data; }
+};
+Cartridge::~Cartridge() { delete[] rom_data; };

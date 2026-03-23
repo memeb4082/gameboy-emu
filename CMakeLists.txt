@@ -8,13 +8,22 @@ find_package(glfw3 CONFIG REQUIRED)
 #    src/cartridge.cpp
 #    src/cpu.cpp
 #)
-file(GLOB SOURCES "src/*.cpp" "src/*.c" "src/*.cc")
+file(GLOB SOURCES 
+  "src/*.cpp" 
+  "src/*.c" "src/*.cc" 
+  "src/cpu/*.cpp"
+  "src/graphics/*.cpp"
+)
 add_executable(gameboy
   ${SOURCES}
   src/glad.c
 )
 # build flags
-set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -Wall -Wextra -Wpedantic -Werror -v")
-target_include_directories(gameboy PUBLIC include)
+set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS}")
+target_include_directories(gameboy PUBLIC 
+  include 
+  include/cpu
+  include/graphics
+)
 target_link_libraries(gameboy PRIVATE glfw)
 

@@ -1,0 +1,22 @@
+#C++ project gitignore
+# Ignore build files
+build/
+bin/
+obj/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+# Ignore IDE files
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.suo
+# os files
+.DS_Store
+Thumbs.db
+# Ignore logs and temporary files
+*.log

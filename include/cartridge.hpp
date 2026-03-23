@@ -1,5 +1,8 @@
+#pragma once
+
 #include "common.h"
-#include "_string.h"
+#include "string.h"
+#include "memory.hpp"
 class Cartridge {
 
   public:
